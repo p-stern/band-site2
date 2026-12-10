@@ -6,6 +6,7 @@ var IMAGES = {
 	hands: "/images/hands.png",
 	bass: "/images/bass.webp",
 	acoustic: "/images/acoustic.png",
+	fpr1: "/images/fpr1.jpg",
 	water: "/images/water.jpg",
 	studio: "/images/studio.jpg",
 	stageLive: "/images/stageLive.jpg",
@@ -25,6 +26,13 @@ var HERO_SLIDES = [
 		alt: "The duo playing on a boat at dusk, Mark “Sparky” Pomianowski on bass and Pete Stern on acoustic guitar lit by red sail light",
 		caption: "On the water",
 		location: "San Francisco Bay"
+	},
+	{
+		src: IMAGES.fpr1,
+		alt: "The duo playing on stage at Fur Peace Ranch",
+		caption: "At Fur Peace Ranch",
+		location: "Darwin, OH",
+		focus: "30% center"
 	},
 	{
 		src: IMAGES.studio,
